@@ -102,12 +102,12 @@ export default function Hero({ onOpenAgendamento }) {
 
           <motion.p
             variants={itemVariants}
-            className="mt-3 max-w-2xl font-nunito text-base sm:text-lg font-medium leading-relaxed text-[#5b403f]"
+            className="mt-3 max-w-2xl font-nunito text-base sm:text-lg font-medium leading-relaxed text-[#4A5568]"
           >
             Na <strong>Escola Borboletinha Encantada</strong> e no <strong>Colégio Estrutura</strong>,
-            oferecemos um ensino completo para formar hoje o amanhã:{' '}
-            <strong>número reduzido de crianças por turma</strong>, robótica, inglês, hortinha,
-            aulas extras de capoeira e balé, e educação socioemocional em ambiente acolhedor.
+            seu filho aprende com afeto, autonomia e segurança:{' '}
+            <strong>turmas reduzidas</strong>, robótica, inglês, hortinha pedagógica e educação
+            socioemocional em um ambiente que acolhe como casa.
           </motion.p>
 
           {/* Pílulas de Destaque das Campanhas Oficiais */}
@@ -130,20 +130,20 @@ export default function Hero({ onOpenAgendamento }) {
           </motion.div>
 
           {/* CTAs de Conversão */}
-          <motion.div variants={itemVariants} className="mt-7 flex flex-wrap items-center gap-3.5">
+          <motion.div variants={itemVariants} className="mt-7 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3.5">
             <button
               type="button"
               onClick={onOpenAgendamento}
-              className="inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#F6C343] to-[#f2b21d] px-7 py-4 font-quicksand text-base font-black text-[#2C3E50] shadow-lg shadow-[#F6C343]/30 hover:scale-105 active:scale-95 transition-transform"
+              className="inline-flex w-full sm:w-auto justify-center items-center gap-2.5 rounded-full bg-gradient-to-r from-[#F6C343] to-[#f2b21d] px-7 py-4 font-quicksand text-base font-black text-[#2C3E50] shadow-lg shadow-[#F6C343]/30 hover:scale-105 active:scale-95 transition-transform"
             >
               <Calendar className="h-5 w-5" />
-              Agendar Visita 2027
+              Agendar Visita Gratuita 2027
             </button>
             <a
               href="#segmentos"
-              className="inline-flex items-center gap-2 rounded-full bg-white border border-slate-200 px-6 py-4 font-quicksand text-sm font-black text-[#1E5A87] shadow-sm hover:border-[#2B90D9] hover:text-[#2B90D9] transition-colors"
+              className="inline-flex w-full sm:w-auto justify-center items-center gap-2 rounded-full bg-white border border-slate-200 px-6 py-4 font-quicksand text-sm font-black text-[#1E5A87] shadow-sm hover:border-[#2B90D9] hover:text-[#2B90D9] transition-colors"
             >
-              Conhecer Turmas
+              Ver Turmas e Horários
               <ArrowDown className="h-4 w-4" />
             </a>
           </motion.div>
@@ -166,7 +166,7 @@ export default function Hero({ onOpenAgendamento }) {
                 </span>
                 <div>
                   <p className="font-quicksand font-bold text-sm text-[#2C3E50]">{pilar.titulo}</p>
-                  <p className="text-xs text-[#6C7A89]">{pilar.sub}</p>
+                  <p className="text-xs text-[#4F5D6B]">{pilar.sub}</p>
                 </div>
               </div>
             ))}
@@ -197,7 +197,7 @@ export default function Hero({ onOpenAgendamento }) {
           </div>
 
           {/* Selo Flutuante Vagas Limitadas */}
-          <div className="absolute -top-3 -right-2 sm:right-2 rounded-2xl bg-[#E63946] px-4 py-2 text-white shadow-xl rotate-[4deg] border-2 border-white">
+          <div className="absolute -top-3 -right-2 sm:right-2 rounded-2xl bg-[#C81E2B] px-4 py-2 text-white shadow-xl rotate-[4deg] border-2 border-white">
             <p className="font-quicksand font-black text-xs uppercase tracking-wider">
               ⚡ Vagas Limitadas
             </p>
@@ -220,7 +220,7 @@ export default function Hero({ onOpenAgendamento }) {
                 Estrutura para Crescer. Valores para a Vida.
               </p>
             </div>
-            <p className="text-[11px] font-black tracking-wider text-[#2B90D9] uppercase mt-0.5">
+            <p className="text-[11px] font-black tracking-wider text-[#1E5A87] uppercase mt-0.5">
               Maternal 1 ao 2º Período • 1º ao 5º Ano do Fundamental
             </p>
           </div>

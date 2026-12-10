@@ -516,7 +516,7 @@
             <!-- Destaques em Cartões com Paleta Luminous (Cards com borda) -->
             <div class="grid grid-cols-3 gap-3 pt-4">
               <div class="p-3.5 rounded-2xl bg-white border border-[rgba(43,144,217,0.12)] shadow-level-1">
-                <span class="font-quicksand text-headline-md text-primary font-bold block">+15 anos</span>
+                <span class="font-quicksand text-headline-md text-primary font-bold block">+10 anos</span>
                 <span class="font-sans text-xs text-brand-subdued font-medium">Tradição em JF</span>
               </div>
               <div class="p-3.5 rounded-2xl bg-white border border-[rgba(43,144,217,0.12)] shadow-level-1">

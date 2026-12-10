@@ -5,7 +5,7 @@ import { Award, Users, GraduationCap } from 'lucide-react';
 const metricas = [
   {
     icon: Award,
-    valor: '+15 anos',
+    valor: '+10 anos',
     titulo: 'Formando gerações',
     desc: 'Tradição, afeto e excelência pedagógica em Juiz de Fora',
     corIcon: 'bg-[#fff8ea] text-[#755700]',
@@ -28,8 +28,8 @@ const metricas = [
 
 export default function BarraAutoridade() {
   return (
-    <section aria-label="Indicadores de Confiança" className="relative z-20 -mt-10 pb-8 px-5">
-      <div className="mx-auto max-w-6xl">
+    <section aria-label="Indicadores de Confiança" className="relative z-20 flow-root bg-[#edf4ff] pb-8 px-5">
+      <div className="mx-auto max-w-6xl -mt-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

@@ -4,7 +4,7 @@ import { X } from 'lucide-react';
 
 export default function FloatingWhatsApp() {
   const [showTooltip, setShowTooltip] = useState(true);
-  const phoneNumber = '553298804496';
+  const phoneNumber = '5532988044966';
   const message = encodeURIComponent('Olá! Gostaria de mais informações sobre a E.I. Borboletinha Encantada e o Colégio Estrutura.');
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
 
@@ -18,7 +18,7 @@ export default function FloatingWhatsApp() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 10, scale: 0.9 }}
             transition={{ duration: 0.3 }}
-            className="pointer-events-auto relative flex items-center gap-2.5 rounded-2xl bg-white px-4 py-3 shadow-2xl border border-emerald-100 max-w-xs"
+            className="pointer-events-auto relative hidden lg:flex items-center gap-2.5 rounded-2xl bg-white px-4 py-3 shadow-2xl border border-emerald-100 max-w-xs"
           >
             <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-base">
               💬
@@ -57,7 +57,7 @@ export default function FloatingWhatsApp() {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Conversar pelo WhatsApp no número 55 32 98804-4496"
+          aria-label="Conversar pelo WhatsApp no número (32) 98804-4966"
           className="relative flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-tr from-[#128C7E] via-[#25D366] to-[#2ecc71] text-white shadow-2xl shadow-[#25D366]/50 transition-shadow hover:shadow-[#25D366]/70 focus:outline-none focus:ring-4 focus:ring-[#25D366]/30"
         >
           {/* SVG Oficial WhatsApp */}

@@ -77,10 +77,10 @@ export default function AgendamentoVisita() {
             </span>
           </div>
           <h2 className="font-quicksand text-3xl sm:text-4xl lg:text-5xl font-black text-[#2C3E50]">
-            Venha conhecer nossa escola encantada!
+            Venha conhecer a escola pessoalmente
           </h2>
-          <p className="mt-3 font-nunito text-[#5b403f] text-base sm:text-lg">
-            Recebemos você e sua família com carinho para apresentar o pátio, as salas de aula, a metodologia socioemocional e tirar todas as dúvidas.
+          <p className="mt-3 font-nunito text-[#4A5568] text-base sm:text-lg">
+            Agende uma visita sem compromisso com nossa coordenação pedagógica. Conheça o pátio, as salas, a hortinha e tire todas as dúvidas sobre 2027.
           </p>
         </motion.div>
 
@@ -144,11 +144,14 @@ export default function AgendamentoVisita() {
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-black uppercase tracking-wider text-[#2C3E50] mb-2">
+                    <label htmlFor="visita-responsavel" className="block text-xs font-black uppercase tracking-wider text-[#2C3E50] mb-2">
                       Seu Nome Completo (Pai / Mãe / Responsável)
                     </label>
                     <input
+                      id="visita-responsavel"
+                      name="nomeResponsavel"
                       type="text"
+                      autoComplete="name"
                       required
                       placeholder="Ex: Mariana Silva"
                       value={formData.nomeResponsavel}
@@ -157,10 +160,12 @@ export default function AgendamentoVisita() {
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-black uppercase tracking-wider text-[#2C3E50] mb-2">
+                    <label htmlFor="visita-crianca" className="block text-xs font-black uppercase tracking-wider text-[#2C3E50] mb-2">
                       Nome e Idade da Criança
                     </label>
                     <input
+                      id="visita-crianca"
+                      name="nomeCrianca"
                       type="text"
                       required
                       placeholder="Ex: Lucas (3 anos)"
@@ -173,10 +178,12 @@ export default function AgendamentoVisita() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-black uppercase tracking-wider text-[#2C3E50] mb-2">
+                    <label htmlFor="visita-turma" className="block text-xs font-black uppercase tracking-wider text-[#2C3E50] mb-2">
                       Turminha de Interesse (Matrículas 2027)
                     </label>
                     <select
+                      id="visita-turma"
+                      name="idadeCiclo"
                       value={formData.idadeCiclo}
                       onChange={(e) => setFormData({ ...formData, idadeCiclo: e.target.value })}
                       className="w-full rounded-2xl bg-[#FAFCFE] px-4 py-3.5 text-sm font-bold text-[#2C3E50] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2B90D9] shadow-sm transition-all"
@@ -189,11 +196,14 @@ export default function AgendamentoVisita() {
                     </select>
                   </div>
                   <div>
-                    <label className="block text-xs font-black uppercase tracking-wider text-[#2C3E50] mb-2">
+                    <label htmlFor="visita-whatsapp" className="block text-xs font-black uppercase tracking-wider text-[#2C3E50] mb-2">
                       WhatsApp para Contato
                     </label>
                     <input
+                      id="visita-whatsapp"
+                      name="telefone"
                       type="tel"
+                      autoComplete="tel"
                       required
                       placeholder="(32) 98804-4966"
                       value={formData.telefone}
@@ -210,7 +220,7 @@ export default function AgendamentoVisita() {
                     type="submit"
                     className="flex-1 rounded-2xl bg-gradient-to-r from-[#2E9A68] to-[#257d54] py-4 text-center font-quicksand font-black text-base text-white shadow-xl shadow-[#2E9A68]/25 transition-all flex items-center justify-center gap-2.5 cursor-pointer"
                   >
-                    <MessageCircle className="h-5 w-5" /> Confirmar e Enviar para o WhatsApp 🦋
+                    <MessageCircle className="h-5 w-5" /> Agendar Visita pelo WhatsApp
                   </motion.button>
                 </div>
               </form>

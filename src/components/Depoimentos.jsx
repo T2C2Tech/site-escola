@@ -187,7 +187,7 @@ export default function Depoimentos() {
               className="flex w-[88%] shrink-0 snap-start flex-col rounded-[2.2rem] bg-white p-7 shadow-md hover:shadow-xl sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] transition-all duration-300 border border-slate-100"
             >
               <div className="flex items-center justify-between mb-4">
-                <div className="flex gap-1" aria-label="5 de 5 estrelas">
+                <div className="flex gap-1" role="img" aria-label="5 de 5 estrelas">
                   {[...Array(5)].map((_, i) => (
                     <Star key={i} className="h-4 w-4 fill-[#F6C343] text-[#F6C343]" />
                   ))}
